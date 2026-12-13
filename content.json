@@ -1,0 +1,489 @@
+{
+  "student": {
+    "name": "Stanley Oshimeje",
+    "preferredName": "Stanley",
+    "tagline": "Human–AI Interaction · Michigan Tech",
+    "role": "Student, HF5430 Human–AI Interaction",
+    "location": "Houghton, MI",
+    "email": "",
+    "links": [],
+    "bio": "Stanley Oshimeje — HF5430 Human–AI Interaction, Fall 2026. Joint projects are included in full on this site. Course presentations are individual. Add outside research in the research array.",
+    "headshot": "assets/headshot-placeholder.svg"
+  },
+  "course": {
+    "code": "HF5430",
+    "title": "Human–AI Interaction",
+    "term": "Fall 2026"
+  },
+  "projects": [
+    {
+      "title": "Automation in Cars: Lane Assist",
+      "type": "Group Project 1",
+      "date": "2026-09",
+      "authors": [
+        "Stanley Oshimeje",
+        "Isabelle House"
+      ],
+      "goal": "Explain what a lane-assist system estimates, detects, and decides, and how that automation sits in the driving task.",
+      "deliverable": "A class presentation of lane assist: its purpose, the driving data it is trained on, and how it intervenes.",
+      "summary": "Lane assist as estimation, detection, and control, trained on real driving video.",
+      "bullets": [
+        "Treats lane assist as three jobs at once: estimate the vehicle’s position and trajectory, detect lane markings and drift, and decide whether to steer.",
+        "Describes training on datasets such as Honda’s HRI Driving Dataset, with a windshield camera and hours of real driving that include merges, lane changes, and turns.",
+        "Connects the architecture to the driver’s role: the system acts when it decides intervention is needed, rather than only displaying a warning."
+      ],
+      "tags": [
+        "automation",
+        "driving",
+        "lane assist"
+      ],
+      "id": "p1-lane-assist",
+      "thumb": "assets/screenshots/p1-lane-assist/thumb.png",
+      "slides": [
+        "assets/screenshots/p1-lane-assist/slides/slide-01.png",
+        "assets/screenshots/p1-lane-assist/slides/slide-02.png",
+        "assets/screenshots/p1-lane-assist/slides/slide-03.png",
+        "assets/screenshots/p1-lane-assist/slides/slide-04.png",
+        "assets/screenshots/p1-lane-assist/slides/slide-05.png",
+        "assets/screenshots/p1-lane-assist/slides/slide-06.png",
+        "assets/screenshots/p1-lane-assist/slides/slide-07.png",
+        "assets/screenshots/p1-lane-assist/slides/slide-08.png",
+        "assets/screenshots/p1-lane-assist/slides/slide-09.png",
+        "assets/screenshots/p1-lane-assist/slides/slide-10.png",
+        "assets/screenshots/p1-lane-assist/slides/slide-11.png",
+        "assets/screenshots/p1-lane-assist/slides/slide-12.png",
+        "assets/screenshots/p1-lane-assist/slides/slide-13.png",
+        "assets/screenshots/p1-lane-assist/slides/slide-14.png",
+        "assets/screenshots/p1-lane-assist/slides/slide-15.png"
+      ],
+      "gallery": [
+        "assets/screenshots/p1-lane-assist/slides/slide-01.png",
+        "assets/screenshots/p1-lane-assist/slides/slide-02.png",
+        "assets/screenshots/p1-lane-assist/slides/slide-03.png"
+      ],
+      "sourceNote": "Slide images are included in this folder. The PowerPoint file is not.",
+      "featured": true
+    },
+    {
+      "title": "Automatic Parking Assist: Critical Periods",
+      "type": "Group Project 2",
+      "date": "2026-10",
+      "authors": [
+        "Stanley Oshimeje",
+        "Isabelle House"
+      ],
+      "goal": "Find where drivers’ expectations, the system’s real limits, and the parking environment come apart for automatic parking assist.",
+      "deliverable": "A study plan across three critical periods: interviews and a cognitive walkthrough, a driver survey guided by a mental-model matrix, and a field study in eight parking settings.",
+      "summary": "Three critical periods for automatic parking assist, and one shared gap between expectation and use.",
+      "bullets": [
+        "Period 1: expectations about speed, setup effort, and the driver’s own responsibility do not match how the system behaves, which shows up as frustration, abandonment, and owners who park manually because it feels faster.",
+        "Cites evidence that automated perpendicular parking can be less efficient than manual parking, and that drivers intervene often until they learn the system.",
+        "Period 2 uses a mental-model matrix to guide a survey of capabilities and limits. Period 3 is a contextual field study across eight parking environments."
+      ],
+      "tags": [
+        "critical periods",
+        "automation",
+        "parking"
+      ],
+      "id": "p2-parking",
+      "thumb": "assets/screenshots/p2-parking/thumb.png",
+      "slides": [
+        "assets/screenshots/p2-parking/slides/slide-01.png",
+        "assets/screenshots/p2-parking/slides/slide-02.png",
+        "assets/screenshots/p2-parking/slides/slide-03.png",
+        "assets/screenshots/p2-parking/slides/slide-04.png",
+        "assets/screenshots/p2-parking/slides/slide-05.png",
+        "assets/screenshots/p2-parking/slides/slide-06.png",
+        "assets/screenshots/p2-parking/slides/slide-07.png",
+        "assets/screenshots/p2-parking/slides/slide-08.png",
+        "assets/screenshots/p2-parking/slides/slide-09.png",
+        "assets/screenshots/p2-parking/slides/slide-10.png",
+        "assets/screenshots/p2-parking/slides/slide-11.png",
+        "assets/screenshots/p2-parking/slides/slide-12.png",
+        "assets/screenshots/p2-parking/slides/slide-13.png",
+        "assets/screenshots/p2-parking/slides/slide-14.png",
+        "assets/screenshots/p2-parking/slides/slide-15.png",
+        "assets/screenshots/p2-parking/slides/slide-16.png"
+      ],
+      "gallery": [
+        "assets/screenshots/p2-parking/slides/slide-01.png",
+        "assets/screenshots/p2-parking/slides/slide-02.png",
+        "assets/screenshots/p2-parking/slides/slide-03.png"
+      ],
+      "sourceNote": "Slide images are included in this folder. The PowerPoint file is not.",
+      "featured": true
+    },
+    {
+      "title": "Trust in an AI Teammate",
+      "type": "Group Project 3",
+      "date": "2026-10",
+      "authors": [
+        "Santo Butler",
+        "Eli Fitzpatrick",
+        "Stanley Oshimeje"
+      ],
+      "goal": "Test how a person’s general trust, and whether an AI teammate looks humanlike, relate to using its advice.",
+      "deliverable": "A task design and participant pipeline: people classify human-written passages as human or AI, see a teammate’s recommendation, and choose again.",
+      "summary": "Dispositional trust and anthropomorphic presentation, measured by whether people use an AI teammate’s advice.",
+      "bullets": [
+        "Grounds the question in Hoff and Bashir (trust as disposition, situation, and experience) and Waytz, Heafner, and Epley (humanlike cues raised trust in a driving simulator).",
+        "Every passage is human-written. Participants first judge human versus AI, then see a teammate’s recommendation and judge again.",
+        "Two conditions: an anthropomorphic teammate and a non-anthropomorphic one. The outcome of interest is advice use and trust after the interaction."
+      ],
+      "tags": [
+        "trust",
+        "anthropomorphism",
+        "advice"
+      ],
+      "id": "p3-teammate",
+      "thumb": "assets/screenshots/p3-teammate/thumb.png",
+      "slides": [
+        "assets/screenshots/p3-teammate/slides/slide-01.png",
+        "assets/screenshots/p3-teammate/slides/slide-02.png",
+        "assets/screenshots/p3-teammate/slides/slide-03.png",
+        "assets/screenshots/p3-teammate/slides/slide-04.png",
+        "assets/screenshots/p3-teammate/slides/slide-06.png",
+        "assets/screenshots/p3-teammate/slides/slide-07.png",
+        "assets/screenshots/p3-teammate/slides/slide-08.png",
+        "assets/screenshots/p3-teammate/slides/slide-09.png",
+        "assets/screenshots/p3-teammate/slides/slide-13.png",
+        "assets/screenshots/p3-teammate/slides/slide-14.png"
+      ],
+      "gallery": [
+        "assets/screenshots/p3-teammate/slides/slide-01.png",
+        "assets/screenshots/p3-teammate/slides/slide-02.png",
+        "assets/screenshots/p3-teammate/slides/slide-03.png"
+      ],
+      "sourceNote": "Selected slides from the group presentation.",
+      "featured": true
+    },
+    {
+      "id": "p4-transparency",
+      "title": "LLM Transparency Prototype",
+      "type": "Project 4",
+      "url": "project-llm-transparency.html",
+      "thumb": "assets/llm-model.png",
+      "summary": "An LLM presentation planner that shows its assumptions and the sources behind generated claims."
+    },
+    {
+      "id": "p5-figma",
+      "title": "Lost but Found: Figma Component Reuse",
+      "type": "Project 5",
+      "url": "project-figma-component-tutorial.html",
+      "thumb": "assets/figma-video-poster.jpg",
+      "summary": "A hands-on tutorial for checking links to reusable Figma components."
+    },
+    {
+      "id": "p6-adoption",
+      "title": "Evaluating AI Adoption in Government and Manufacturing",
+      "type": "Project 6",
+      "url": "project-ai-adoption.html",
+      "summary": "Public procurement guidance and a manufacturing inspection pilot checklist."
+    }
+  ],
+  "presentations": [
+    {
+      "title": "Mobile Robot Path Planning",
+      "type": "Course presentation",
+      "date": "2026-09-03",
+      "authors": [
+        "Stanley Oshimeje"
+      ],
+      "summary": "How a mobile robot chooses the next move: graphs, shortest paths, reinforcement learning, and EMQL.",
+      "bullets": [
+        "Frames path planning as a decision about where to move next, not only a geometric drawing of a route.",
+        "Covers classical graph search and shortest paths alongside learning methods, including reinforcement learning and EMQL.",
+        "Sits in the course’s early automation material: the planner is an agent acting in a space the person also has to understand."
+      ],
+      "tags": [
+        "robotics",
+        "planning"
+      ],
+      "id": "stanley-path",
+      "thumb": "assets/screenshots/stanley-path/thumb.png",
+      "slides": [
+        "assets/screenshots/stanley-path/slides/slide-01.png",
+        "assets/screenshots/stanley-path/slides/slide-02.png",
+        "assets/screenshots/stanley-path/slides/slide-03.png",
+        "assets/screenshots/stanley-path/slides/slide-04.png",
+        "assets/screenshots/stanley-path/slides/slide-05.png",
+        "assets/screenshots/stanley-path/slides/slide-06.png",
+        "assets/screenshots/stanley-path/slides/slide-07.png",
+        "assets/screenshots/stanley-path/slides/slide-08.png",
+        "assets/screenshots/stanley-path/slides/slide-09.png",
+        "assets/screenshots/stanley-path/slides/slide-10.png"
+      ],
+      "gallery": [
+        "assets/screenshots/stanley-path/slides/slide-01.png",
+        "assets/screenshots/stanley-path/slides/slide-02.png",
+        "assets/screenshots/stanley-path/slides/slide-03.png"
+      ],
+      "sourceNote": "Slide images are included in this folder. The PowerPoint file is not.",
+      "featured": false
+    },
+    {
+      "title": "Human–Robot Interaction: A Survey",
+      "type": "Course presentation",
+      "date": "2026-09-08",
+      "authors": [
+        "Stanley Oshimeje"
+      ],
+      "summary": "Goodrich and Schultz (2007) on the field of HRI, its problems, and its human-factors base.",
+      "bullets": [
+        "Source: Goodrich and Schultz, Foundations and Trends in Human–Computer Interaction (2007).",
+        "A survey of the field: what counts as human–robot interaction, which challenges recur, and which of them are human-factors problems.",
+        "Presented as a source-constrained synthesis rather than a new experiment."
+      ],
+      "tags": [
+        "HRI",
+        "survey"
+      ],
+      "id": "stanley-hri",
+      "thumb": "assets/screenshots/stanley-hri/thumb.png",
+      "slides": [
+        "assets/screenshots/stanley-hri/slides/slide-1.png",
+        "assets/screenshots/stanley-hri/slides/slide-2.png",
+        "assets/screenshots/stanley-hri/slides/slide-3.png",
+        "assets/screenshots/stanley-hri/slides/slide-4.png",
+        "assets/screenshots/stanley-hri/slides/slide-5.png",
+        "assets/screenshots/stanley-hri/slides/slide-6.png",
+        "assets/screenshots/stanley-hri/slides/slide-7.png"
+      ],
+      "gallery": [
+        "assets/screenshots/stanley-hri/slides/slide-1.png",
+        "assets/screenshots/stanley-hri/slides/slide-2.png",
+        "assets/screenshots/stanley-hri/slides/slide-3.png"
+      ],
+      "sourceNote": "Slide images are included in this folder. The PowerPoint file is not.",
+      "featured": true
+    },
+    {
+      "title": "Anthropomorphism",
+      "type": "Course presentation",
+      "date": "2026-09-24",
+      "authors": [
+        "Stanley Oshimeje"
+      ],
+      "summary": "Why people attribute human minds to machines, and why people differ in how readily they do it.",
+      "bullets": [
+        "Draws on Epley et al. (2007, 2008) and Waytz et al. (2010).",
+        "Anthropomorphism is a judgment about a mind, not only a cute face or a voice.",
+        "Individual differences matter: the same machine does not pull the same humanlike reading from every person.",
+        "That difference is why avatar and teammate studies in this course treat presentation as a variable, not as decoration."
+      ],
+      "tags": [
+        "anthropomorphism"
+      ],
+      "id": "stanley-anthro",
+      "thumb": "assets/screenshots/stanley-anthro/thumb.png",
+      "slides": [
+        "assets/screenshots/stanley-anthro/slides/slide-01.png",
+        "assets/screenshots/stanley-anthro/slides/slide-02.png",
+        "assets/screenshots/stanley-anthro/slides/slide-03.png",
+        "assets/screenshots/stanley-anthro/slides/slide-04.png",
+        "assets/screenshots/stanley-anthro/slides/slide-05.png",
+        "assets/screenshots/stanley-anthro/slides/slide-06.png",
+        "assets/screenshots/stanley-anthro/slides/slide-07.png",
+        "assets/screenshots/stanley-anthro/slides/slide-08.png",
+        "assets/screenshots/stanley-anthro/slides/slide-09.png",
+        "assets/screenshots/stanley-anthro/slides/slide-10.png",
+        "assets/screenshots/stanley-anthro/slides/slide-11.png"
+      ],
+      "gallery": [
+        "assets/screenshots/stanley-anthro/slides/slide-01.png",
+        "assets/screenshots/stanley-anthro/slides/slide-02.png",
+        "assets/screenshots/stanley-anthro/slides/slide-03.png"
+      ],
+      "sourceNote": "Slide images are included in this folder. The PowerPoint file is not.",
+      "featured": true
+    },
+    {
+      "title": "How We Understand AI and Automation",
+      "type": "Course presentation",
+      "date": "2026-10-15",
+      "authors": [
+        "Stanley Oshimeje"
+      ],
+      "summary": "A critical reading of mental models, transparency, and whether an internal model is required for control.",
+      "bullets": [
+        "Asks whether a person must hold an internal model of an AI or automated system in order to work with it.",
+        "Puts mental models next to transparency: showing the system is one way to support that model, not a substitute for asking if the model is needed.",
+        "Reads this through control theory, as a critique rather than a restatement of the chapter."
+      ],
+      "tags": [
+        "mental models",
+        "transparency"
+      ],
+      "id": "stanley-mental",
+      "thumb": "assets/screenshots/stanley-mental/thumb.png",
+      "slides": [
+        "assets/screenshots/stanley-mental/slides/slide-01.png",
+        "assets/screenshots/stanley-mental/slides/slide-02.png",
+        "assets/screenshots/stanley-mental/slides/slide-03.png",
+        "assets/screenshots/stanley-mental/slides/slide-04.png",
+        "assets/screenshots/stanley-mental/slides/slide-05.png",
+        "assets/screenshots/stanley-mental/slides/slide-06.png",
+        "assets/screenshots/stanley-mental/slides/slide-07.png",
+        "assets/screenshots/stanley-mental/slides/slide-08.png",
+        "assets/screenshots/stanley-mental/slides/slide-09.png",
+        "assets/screenshots/stanley-mental/slides/slide-10.png"
+      ],
+      "gallery": [
+        "assets/screenshots/stanley-mental/slides/slide-01.png",
+        "assets/screenshots/stanley-mental/slides/slide-02.png",
+        "assets/screenshots/stanley-mental/slides/slide-03.png"
+      ],
+      "sourceNote": "Slide images are included in this folder. The PowerPoint file is not.",
+      "featured": true
+    },
+    {
+      "id": "stanley-trust",
+      "title": "Interpersonal Trust",
+      "type": "Course presentation",
+      "date": "2026",
+      "authors": [
+        "Stanley Oshimeje"
+      ],
+      "bullets": [
+        "Reviews Mayer, Davis, and Schoorman’s model of organizational trust.",
+        "Explains how perceived trustworthiness and willingness to accept vulnerability relate to decisions about risk."
+      ],
+      "thumb": "assets/screenshots/stanley-trust/thumb.png",
+      "slides": [
+        "assets/screenshots/stanley-trust/slides/slide-01.png",
+        "assets/screenshots/stanley-trust/slides/slide-02.png",
+        "assets/screenshots/stanley-trust/slides/slide-03.png",
+        "assets/screenshots/stanley-trust/slides/slide-04.png",
+        "assets/screenshots/stanley-trust/slides/slide-05.png",
+        "assets/screenshots/stanley-trust/slides/slide-06.png",
+        "assets/screenshots/stanley-trust/slides/slide-07.png",
+        "assets/screenshots/stanley-trust/slides/slide-08.png",
+        "assets/screenshots/stanley-trust/slides/slide-09.png",
+        "assets/screenshots/stanley-trust/slides/slide-10.png",
+        "assets/screenshots/stanley-trust/slides/slide-11.png",
+        "assets/screenshots/stanley-trust/slides/slide-12.png",
+        "assets/screenshots/stanley-trust/slides/slide-13.png",
+        "assets/screenshots/stanley-trust/slides/slide-14.png"
+      ],
+      "tags": [
+        "interpersonal trust",
+        "risk",
+        "organizational psychology"
+      ]
+    },
+    {
+      "id": "stanley-diagnostics",
+      "title": "Human–AI Deep Dive: Diagnostic Accuracy",
+      "type": "Course presentation",
+      "date": "2026",
+      "authors": [
+        "Stanley Oshimeje"
+      ],
+      "bullets": [
+        "Reviews Shan and colleagues’ systematic review of diagnostic accuracy in clinicians and large language models.",
+        "Examines how differences in clinical cases and study methods limit interpretation."
+      ],
+      "thumb": "assets/screenshots/stanley-diagnostics/thumb.png",
+      "slides": [
+        "assets/screenshots/stanley-diagnostics/slides/slide-01.png",
+        "assets/screenshots/stanley-diagnostics/slides/slide-02.png",
+        "assets/screenshots/stanley-diagnostics/slides/slide-03.png",
+        "assets/screenshots/stanley-diagnostics/slides/slide-04.png",
+        "assets/screenshots/stanley-diagnostics/slides/slide-05.png",
+        "assets/screenshots/stanley-diagnostics/slides/slide-06.png",
+        "assets/screenshots/stanley-diagnostics/slides/slide-07.png",
+        "assets/screenshots/stanley-diagnostics/slides/slide-08.png",
+        "assets/screenshots/stanley-diagnostics/slides/slide-09.png",
+        "assets/screenshots/stanley-diagnostics/slides/slide-10.png"
+      ],
+      "tags": [
+        "large language models",
+        "diagnostic accuracy",
+        "systematic review"
+      ]
+    }
+  ],
+  "research": [],
+  "cv": {
+    "education": [
+      {
+        "school": "Michigan Technological University",
+        "degree": "Program — update this line",
+        "years": "—",
+        "details": "HF5430 Human–AI Interaction (Fall 2026)"
+      }
+    ],
+    "skills": [
+      "Human–AI interaction concepts",
+      "Collaborative course projects",
+      "Course presentations"
+    ],
+    "experience": [],
+    "other": [
+      "Add jobs, research, awards, or publications here."
+    ]
+  },
+  "fellowshipPresentations": [
+    {
+      "id": "ef-salms",
+      "title": "Smart Adaptive Lane Marking System (SALMS)",
+      "type": "Fellowship presentation",
+      "date": "2026",
+      "authors": [
+        "Adams",
+        "Joab",
+        "Stanley Oshimeje"
+      ],
+      "bullets": [
+        "Our team explored potential users, buyers, and markets for an adaptive road-marking concept designed for difficult visibility conditions.",
+        "The slides show how secondary research narrowed the concept and informed a proposed pilot. This phase did not include completed customer interviews."
+      ],
+      "tags": [
+        "Market research",
+        "Road safety",
+        "Commercialization"
+      ],
+      "thumb": "assets/screenshots/ef-salms/thumb.png",
+      "slides": [
+        "assets/screenshots/ef-salms/slides/slide-01.png",
+        "assets/screenshots/ef-salms/slides/slide-02.png",
+        "assets/screenshots/ef-salms/slides/slide-03.png",
+        "assets/screenshots/ef-salms/slides/slide-04.png",
+        "assets/screenshots/ef-salms/slides/slide-05.png",
+        "assets/screenshots/ef-salms/slides/slide-06.png",
+        "assets/screenshots/ef-salms/slides/slide-08.png",
+        "assets/screenshots/ef-salms/slides/slide-09.png",
+        "assets/screenshots/ef-salms/slides/slide-10.png",
+        "assets/screenshots/ef-salms/slides/slide-11.png"
+      ]
+    },
+    {
+      "id": "ef-d2hglo",
+      "title": "D2HGlo: Our Journey",
+      "type": "Fellowship presentation",
+      "date": "2026",
+      "authors": [
+        "Stanley Oshimeje",
+        "Maya Van Berkum"
+      ],
+      "bullets": [
+        "Our team examined how a proposed diagnostic technology might fit into glioma care and where it could support clinical decisions.",
+        "The slides trace how market research and customer discovery shifted the team’s focus toward workflow integration and the timing of useful information."
+      ],
+      "tags": [
+        "Customer discovery",
+        "Clinical workflows",
+        "Commercialization"
+      ],
+      "thumb": "assets/screenshots/ef-d2hglo/thumb.png",
+      "slides": [
+        "assets/screenshots/ef-d2hglo/slides/slide-1.png",
+        "assets/screenshots/ef-d2hglo/slides/slide-2.png",
+        "assets/screenshots/ef-d2hglo/slides/slide-3.png",
+        "assets/screenshots/ef-d2hglo/slides/slide-4.png",
+        "assets/screenshots/ef-d2hglo/slides/slide-5.png",
+        "assets/screenshots/ef-d2hglo/slides/slide-6.png"
+      ]
+    }
+  ]
+}
