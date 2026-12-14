@@ -177,8 +177,21 @@
       "id": "p6-adoption",
       "title": "Evaluating AI Adoption in Government and Manufacturing",
       "type": "Project 6",
-      "url": "project-ai-adoption.html",
-      "summary": "Public procurement guidance and a manufacturing inspection pilot checklist."
+      "authors": ["Stanislaus Oshimeje"],
+      "bullets": [
+        "Public procurement guidance and a manufacturing inspection pilot checklist."
+      ],
+      "links": [
+        { "label": "View the project case study", "url": "project-ai-adoption.html" }
+      ],
+      "thumb": "assets/screenshots/p6-adoption/slide-01.png",
+      "slides": [
+        "assets/screenshots/p6-adoption/slide-01.png",
+        "assets/screenshots/p6-adoption/slide-02.png",
+        "assets/screenshots/p6-adoption/slide-03.png",
+        "assets/screenshots/p6-adoption/slide-04.png",
+        "assets/screenshots/p6-adoption/slide-05.png"
+      ]
     }
   ],
   "presentations": [
