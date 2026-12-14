@@ -748,7 +748,12 @@ main {
 
 .lightbox.is-open {
   display: grid;
-  grid-template-rows: auto 1fr auto;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+}
+
+.lightbox:fullscreen {
+  width: 100%;
+  height: 100%;
 }
 
 .lightbox-bar {
@@ -765,6 +770,12 @@ main {
   font-weight: 650;
 }
 
+.lightbox-actions {
+  display: flex;
+  flex: none;
+  gap: 0.5rem;
+}
+
 .lightbox-count {
   color: #cfcfcf;
   font-size: 0.85rem;
@@ -774,8 +785,8 @@ main {
 
 .lightbox-stage {
   display: grid;
-  grid-template-columns: auto 1fr auto;
-  align-items: center;
+  grid-template: minmax(0, 1fr) / auto minmax(0, 1fr) auto;
+  align-items: stretch;
   gap: 0.5rem;
   padding: 0 0.5rem 0.5rem;
   min-height: 0;
@@ -783,23 +794,20 @@ main {
 
 .lightbox-slide {
   margin: 0;
+  min-width: 0;
   min-height: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
 }
 
 .lightbox-slide img {
-  max-width: min(1100px, 100%);
-  max-height: calc(100vh - 9rem);
-  width: auto;
-  height: auto;
-  background: #000;
-  border-radius: 4px;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .lb-nav,
-.lb-close {
+.lb-close,
+.lb-fullscreen {
   border: 1px solid rgba(255, 255, 255, 0.35);
   background: rgba(255, 255, 255, 0.08);
   color: #fff;
@@ -809,6 +817,7 @@ main {
 }
 
 .lb-nav {
+  align-self: center;
   width: 2.6rem;
   height: 4.5rem;
   font-size: 1.6rem;
@@ -820,8 +829,36 @@ main {
   cursor: default;
 }
 
-.lb-close {
+.lb-close,
+.lb-fullscreen {
   padding: 0.35rem 0.7rem;
+}
+
+.lb-fullscreen[hidden] {
+  display: none;
+}
+
+@media (max-width: 560px) {
+  .lightbox-bar {
+    gap: 0.5rem;
+    padding-inline: 0.5rem;
+  }
+
+  .lightbox-stage {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: minmax(0, 1fr) auto;
+    padding-inline: 0.25rem;
+  }
+
+  .lightbox-slide {
+    grid-area: 1 / 1 / 2 / -1;
+  }
+
+  .lb-nav {
+    grid-row: 2;
+    width: 100%;
+    height: 2.75rem;
+  }
 }
 
 .lightbox-help {

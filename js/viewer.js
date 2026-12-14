@@ -368,11 +368,15 @@
     root.className = "lightbox";
     root.setAttribute("role", "dialog");
     root.setAttribute("aria-modal", "true");
+    root.setAttribute("aria-labelledby", "lb-title");
     root.setAttribute("aria-hidden", "true");
     root.innerHTML =
       "<div class='lightbox-bar'>" +
         "<h2 class='lightbox-title' id='lb-title'></h2>" +
-        "<button class='lb-close' type='button'>Close</button>" +
+        "<div class='lightbox-actions'>" +
+          "<button class='lb-fullscreen' type='button' hidden>Full screen</button>" +
+          "<button class='lb-close' type='button'>Close</button>" +
+        "</div>" +
       "</div>" +
       "<div class='lightbox-stage'>" +
         "<button class='lb-nav' type='button' data-dir='-1' aria-label='Previous slide'>‹</button>" +
@@ -386,6 +390,8 @@
     const img = root.querySelector("img");
     const prev = root.querySelector("[data-dir='-1']");
     const next = root.querySelector("[data-dir='1']");
+    const fullscreen = root.querySelector(".lb-fullscreen");
+    fullscreen.hidden = !document.fullscreenEnabled || typeof root.requestFullscreen !== "function";
     let current = null;
     let index = 0;
     let lastFocus = null;
@@ -414,6 +420,7 @@
     }
 
     function close() {
+      if (document.fullscreenElement === root) document.exitFullscreen().catch(() => {});
       root.classList.remove("is-open");
       root.setAttribute("aria-hidden", "true");
       document.body.classList.remove("lightbox-open");
@@ -429,6 +436,13 @@
       show();
     }
 
+    fullscreen.addEventListener("click", function () {
+      const action = document.fullscreenElement === root ? document.exitFullscreen() : root.requestFullscreen();
+      action.catch(() => {});
+    });
+    document.addEventListener("fullscreenchange", function () {
+      fullscreen.textContent = document.fullscreenElement === root ? "Exit full screen" : "Full screen";
+    });
     root.querySelector(".lb-close").addEventListener("click", close);
     prev.addEventListener("click", function () { step(-1); });
     next.addEventListener("click", function () { step(1); });
