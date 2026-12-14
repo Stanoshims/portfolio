@@ -114,7 +114,7 @@ await page('index.html', 'Human Factors & UX Research', 'A portfolio of human fa
 </div><figure class="hero-photo"><img src="assets/stanislaus.jpg" alt="Stanislaus Oshimeje speaking with event attendees"></figure></div></section>
 <section class="wrap page-wrap impact-feature" id="ux-impact" aria-labelledby="ux-impact-heading">
   <h2 id="ux-impact-heading">UX Research with Real-World Impact</h2>
-  <p class="lede">I study how people interact with digital interfaces, including websites, video games, research simulators, and AI tools. I use behavioral evidence to develop design recommendations that have informed improvements across three web platforms.</p>
+  <p class="lede">I study how people interact with digital interfaces, including websites, video games, research simulators, and AI tools. I turn behavioral evidence into design recommendations that have informed improvements to web platforms.</p>
   <div class="card-grid">${projects.filter(item => item.impact).map(card).join('')}</div>
 </section>
 <section class="wrap page-wrap featured"><div class="section-head"><h2>Selected work</h2>${link('projects.html', 'All projects')}</div>
