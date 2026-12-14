@@ -107,7 +107,7 @@ await page('index.html', 'Human Factors & UX Research', 'A portfolio of human fa
 <section class="home-hero"><div class="wrap hero-layout"><div class="hero-copy">
   <p class="kicker">Human Factors &amp; UX Research</p>
   <h1>Stanislaus<br>Oshimeje<span>.</span></h1>
-  <p class="hero-lede">I study how people make decisions with technology, from AI advice and social robots to training and worksite safety.</p>
+  <p class="hero-lede">I study human capabilities and limitations and use those insights to design technology that helps people learn, think, and make decisions.</p>
   <p class="hero-affiliation">PhD researcher · Michigan Technological University</p>
   <div class="actions"><a class="btn btn-primary" href="projects.html">Explore selected work</a></div>
   ${profiles()}
