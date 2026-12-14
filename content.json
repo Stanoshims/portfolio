@@ -475,14 +475,28 @@
         "Clinical workflows",
         "Commercialization"
       ],
-      "thumb": "assets/screenshots/ef-d2hglo/thumb.png",
+      "links": [
+        {
+          "label": "View full-size slides in Canva",
+          "url": "https://canva.link/4mm4mgvlep6nqbe"
+        }
+      ],
+      "thumb": "assets/screenshots/ef-d2hglo/canva/slide-01.png",
       "slides": [
-        "assets/screenshots/ef-d2hglo/slides/slide-1.png",
-        "assets/screenshots/ef-d2hglo/slides/slide-2.png",
-        "assets/screenshots/ef-d2hglo/slides/slide-3.png",
-        "assets/screenshots/ef-d2hglo/slides/slide-4.png",
-        "assets/screenshots/ef-d2hglo/slides/slide-5.png",
-        "assets/screenshots/ef-d2hglo/slides/slide-6.png"
+        "assets/screenshots/ef-d2hglo/canva/slide-01.png",
+        "assets/screenshots/ef-d2hglo/canva/slide-02.png",
+        "assets/screenshots/ef-d2hglo/canva/slide-03.png",
+        "assets/screenshots/ef-d2hglo/canva/slide-04.png",
+        "assets/screenshots/ef-d2hglo/canva/slide-05.png",
+        "assets/screenshots/ef-d2hglo/canva/slide-06.png",
+        "assets/screenshots/ef-d2hglo/canva/slide-07.png",
+        "assets/screenshots/ef-d2hglo/canva/slide-08.png",
+        "assets/screenshots/ef-d2hglo/canva/slide-09.png",
+        "assets/screenshots/ef-d2hglo/canva/slide-10.png",
+        "assets/screenshots/ef-d2hglo/canva/slide-11.png",
+        "assets/screenshots/ef-d2hglo/canva/slide-12.png",
+        "assets/screenshots/ef-d2hglo/canva/slide-13.png",
+        "assets/screenshots/ef-d2hglo/canva/slide-14.png"
       ]
     }
   ]
