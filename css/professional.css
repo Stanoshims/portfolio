@@ -141,6 +141,9 @@ figcaption { font-size: .915rem; color: var(--muted); padding-top: .5rem; }
 .demo { border: 1px solid var(--border); padding: .85rem; margin: 1.1rem 0; border-radius: var(--radius); background: #fff; }
 .demo summary { cursor: pointer; color: var(--accent); font-weight: 650; }
 .demo iframe { display: block; width: 100%; margin-top: .75rem; border: 1px solid var(--border); }
+.timeline #stem-teacher { scroll-margin-top: 6rem; }
+.teaching-video { max-width: 42rem; }
+.teaching-video iframe { aspect-ratio: 16 / 9; }
 .demo-fields { display: flex; flex-wrap: wrap; gap: .5rem; margin: .75rem 0; }
 .demo-fields span { padding: .5rem; border: 2px solid #b8c8c2; border-radius: 6px; }
 .demo:has(.demo-toggle input:checked) #linked-example { border-color: var(--accent); box-shadow: inset 0 0 0 2px var(--accent); }

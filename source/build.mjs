@@ -114,7 +114,7 @@ await page('index.html', 'Human Factors & UX Research', 'A portfolio of human fa
 </div><figure class="hero-photo"><img src="assets/stanislaus.jpg" alt="Stanislaus Oshimeje speaking with event attendees"></figure></div></section>
 <section class="wrap page-wrap impact-feature" id="ux-impact" aria-labelledby="ux-impact-heading">
   <h2 id="ux-impact-heading">UX Research with Real-World Impact</h2>
-  <p class="lede">I study how people use digital services, then share evidence and design recommendations with the teams responsible for them. My findings have informed improvements across three platforms.</p>
+  <p class="lede">I study how people interact with digital interfaces, including websites, video games, research simulators, and AI tools. I use behavioral evidence to develop design recommendations that have informed improvements across three web platforms.</p>
   <div class="card-grid">${projects.filter(item => item.impact).map(card).join('')}</div>
 </section>
 <section class="wrap page-wrap featured"><div class="section-head"><h2>Selected work</h2>${link('projects.html', 'All projects')}</div>
@@ -194,8 +194,11 @@ ${intro('Technical skills', 'How I design studies, analyze behavior, prototype i
 </article>`).join('')}</div>`));
 await page('experience.html', 'Professional Experience', 'Research, commercialization, education, and training experience.', 'experience.html', wrap(`
 ${intro('Professional experience', 'Human factors research and technology commercialization, grounded in international teaching and workplace training.')}
-<div class="timeline">${sections.experience.map(([title, org, date, copy, materials]) => `<article><p class="meta">${escape(date)}</p>
-<div><h2>${escape(title)}</h2><p class="org">${escape(org)}</p><p>${escape(copy)}</p>${itemLinks(materials)}</div></article>`).join('')}</div>
+<div class="timeline">${sections.experience.map(([title, org, date, copy, materials, lesson]) => `<article${lesson ? ' id="stem-teacher"' : ''}><p class="meta">${escape(date)}</p>
+<div><h2>${escape(title)}</h2><p class="org">${escape(org)}</p><p>${escape(copy)}</p>
+${lesson ? `<details class="demo teaching-video"><summary>${escape(lesson.title)}</summary>
+<iframe title="${escape(lesson.title)}" src="${escape(lesson.embed)}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</details>` : ''}${itemLinks(materials)}</div></article>`).join('')}</div>
 <section class="resource-strip"><div><h2>Teach Galápagos</h2><p>Curriculum design and professional development for English teachers, with lesson observation and feedback.</p>
 ${itemLinks([['Content and Language Integrated Learning workshop (PowerPoint)', 'assets/clil-teacher-training.pptx'],['Project-based learning workshop (PowerPoint)', 'assets/project-based-teaching.pptx']])}</div>
 <a class="btn" href="${google}/project-page">View teaching project</a></section>

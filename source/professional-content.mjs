@@ -467,7 +467,12 @@ export const sections = {
       "STEM Teacher",
       "Torremar Bilingual High School · Ecuador",
       "Apr 2020–May 2023",
-      "Taught science and technology, developed hybrid STEM courses, and integrated robotics and coding into hands-on lessons."
+      "Taught science and technology, developed hybrid STEM courses, and integrated robotics and coding into hands-on lessons.",
+      [["Watch the 10th-grade social studies lesson on YouTube", "https://www.youtube.com/watch?v=zvq_GK7jJSk"]],
+      {
+        "title": "Classroom teaching sample · The Abolitionist Movement (10th-grade social studies)",
+        "embed": "https://www.youtube-nocookie.com/embed/zvq_GK7jJSk"
+      }
     ],
     [
       "Training Facilitator",
