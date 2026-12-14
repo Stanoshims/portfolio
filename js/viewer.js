@@ -13,7 +13,7 @@
   const needsData = Object.values(roots).some(Boolean);
   if (!needsData) return;
 
-  fetch("content.json")
+  fetch(document.currentScript?.dataset.contentUrl || "content.json")
     .then(function (res) {
       if (!res.ok) throw new Error("content.json " + res.status);
       return res.json();

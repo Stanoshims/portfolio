@@ -1,9 +1,15 @@
-import { writeFile, copyFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { writeFile, readFile, copyFile } from 'node:fs/promises';
 import { resolve, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { categories, projects, sections } from './professional-content.mjs';
 
 const site = process.argv[2] ? resolve(process.argv[2]) : fileURLToPath(new URL('../', import.meta.url));
+const courseContent = new URL('./course-content.json', import.meta.url);
+const viewerVersion = createHash('sha256')
+  .update(await readFile(courseContent))
+  .update(await readFile(new URL('../js/viewer.js', import.meta.url)))
+  .digest('hex').slice(0, 12);
 const cv = 'assets/stanislaus-oshimeje-cv.pdf';
 const linkedin = 'https://www.linkedin.com/in/stanislaus-oshimeje';
 const github = 'https://github.com/Stanoshims';
@@ -52,7 +58,7 @@ function layout(title, description, active, content, script = false) {
 </div></header>
 <main id="main">${content}</main>
 <footer class="site-footer"><div class="wrap foot"><div><strong>Stanislaus Oshimeje</strong><p>Human factors and UX research · Houghton, Michigan</p></div>${profiles()}</div></footer>
-${script ? '<script src="js/viewer.js"></script>' : ''}
+${script ? `<script src="js/viewer.js?v=${viewerVersion}" data-content-url="content.json?v=${viewerVersion}"></script>` : ''}
 </body>
 </html>`;
 }
@@ -248,5 +254,4 @@ await page('course-presentations.html', 'HF5430 Course Presentations', 'Individu
 <a class="back-link" href="hf5430.html">HF5430 course portfolio</a>
 ${intro('Course presentations', 'Six individual presentations from HF5430 Human–AI Interaction.')}
 <div class="work-list" data-render="presentations"></div>`), true);
-const courseContent = fileURLToPath(new URL('./course-content.json', import.meta.url));
 await copyFile(courseContent, join(site, 'content.json'));
