@@ -9,6 +9,7 @@ const courseContent = new URL('./course-content.json', import.meta.url);
 const viewerVersion = createHash('sha256')
   .update(await readFile(courseContent))
   .update(await readFile(new URL('../js/viewer.js', import.meta.url)))
+  .update(await readFile(new URL('../css/template.css', import.meta.url)))
   .digest('hex').slice(0, 12);
 const cv = 'assets/stanislaus-oshimeje-cv.pdf';
 const linkedin = 'https://www.linkedin.com/in/stanislaus-oshimeje';
@@ -48,7 +49,7 @@ function layout(title, description, active, content, script = false) {
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escape(title)} | Stanislaus Oshimeje</title><meta name="description" content="${escape(description)}">
-<link rel="stylesheet" href="css/template.css"><link rel="stylesheet" href="css/professional.css">
+<link rel="stylesheet" href="css/template.css${script ? `?v=${viewerVersion}` : ''}"><link rel="stylesheet" href="css/professional.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -218,7 +219,7 @@ ${intro('Presentations and achievements', 'Selected talks, conference contributi
 <section class="category" id="fellowship" aria-labelledby="fellowship-title">
   <h2 id="fellowship-title">Entrepreneurial Fellowship</h2>
   <p class="lede">Team presentations from my technology commercialization work with Michigan Tech’s Office of Innovation and Commercialization.</p>
-  <div class="work-list" data-render="presentations" data-collection="fellowship"></div>
+  <div class="project-gallery presentation-gallery" data-render="presentations" data-collection="fellowship"></div>
 </section>
 <div class="resource-strip"><div><h2>Course presentations</h2><p>Six individual HF5430 presentations with slide viewers.</p></div><a class="btn" href="course-presentations.html">View course presentations</a></div>`), true);
 await page('research.html', 'Research and Publications', 'Verified publications, academic contributions, and research profiles.', 'projects.html', wrap(`
@@ -253,5 +254,5 @@ await page('course-projects.html', 'HF5430 Course Projects', 'Group projects and
 await page('course-presentations.html', 'HF5430 Course Presentations', 'Individual Human–AI Interaction presentations by Stanley Oshimeje.', 'presentations.html', wrap(`
 <a class="back-link" href="hf5430.html">HF5430 course portfolio</a>
 ${intro('Course presentations', 'Six individual presentations from HF5430 Human–AI Interaction.')}
-<div class="work-list" data-render="presentations"></div>`), true);
+<div class="project-gallery presentation-gallery" data-render="presentations"></div>`), true);
 await copyFile(courseContent, join(site, 'content.json'));

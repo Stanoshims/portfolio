@@ -48,10 +48,11 @@
       setupProjectDetail(byId);
     }
     if (roots.presentations) {
+      const renderPresentation = roots.presentations.classList.contains("presentation-gallery") ? presentationTile : workCard;
       roots.presentations.innerHTML = presentations
         .slice()
         .reverse()
-        .map(function (item) { return workCard(item); })
+        .map(renderPresentation)
         .join("");
     }
     if (roots.featuredProjects) {
@@ -95,7 +96,7 @@
     }
   }
 
-  function projectTile(item) {
+  function projectTile(item, openSlides = false) {
     const n = (item.slides || []).length;
     const contents =
         (item.thumb ? "<img src='" + esc(item.thumb) + "' alt='' />" : "") +
@@ -106,7 +107,23 @@
         "</span>";
     return item.url
       ? "<a class='project-tile' href='" + esc(item.url) + "'>" + contents + "</a>"
-      : "<button class='project-tile' type='button' data-project='" + esc(item.id) + "'>" + contents + "</button>";
+      : "<button class='project-tile' type='button' " + (openSlides ? "data-open" : "data-project") + "='" + esc(item.id) + "'>" + contents + "</button>";
+  }
+
+  function presentationTile(item) {
+    const bullets = item.bullets || [];
+    const metadata = metaLine(item);
+    return "<article class='presentation-tile' id='" + esc(item.id) + "'>" +
+      projectTile(item, true) +
+      "<details class='presentation-details'><summary>Details and links</summary>" +
+        (metadata ? "<p class='work-meta'>" + esc(metadata) + "</p>" : "") +
+        facts(item) +
+        (item.summary ? "<p>" + esc(item.summary) + "</p>" : "") +
+        (bullets.length ? "<ul class='summary-list'>" +
+          bullets.map(function (bullet) { return "<li>" + esc(bullet) + "</li>"; }).join("") + "</ul>" : "") +
+        linkList(item) +
+        tags(item) +
+      "</details></article>";
   }
 
   function setupProjectDetail(byId) {
