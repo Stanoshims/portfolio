@@ -475,12 +475,10 @@
         "Clinical workflows",
         "Commercialization"
       ],
-      "links": [
-        {
-          "label": "View full-size slides in Canva",
-          "url": "https://canva.link/4mm4mgvlep6nqbe"
-        }
-      ],
+      "slideSource": {
+        "label": "View full-size slides in Canva",
+        "url": "https://canva.link/4mm4mgvlep6nqbe"
+      },
       "thumb": "assets/screenshots/ef-d2hglo/canva/slide-01.png",
       "slides": [
         "assets/screenshots/ef-d2hglo/canva/slide-01.png",

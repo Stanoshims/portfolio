@@ -312,10 +312,11 @@
   }
 
   function linkList(item) {
-    if (!item.links || !item.links.length) return "";
+    const links = item.slideSource ? [item.slideSource, ...(item.links || [])] : item.links;
+    if (!links || !links.length) return "";
     return (
       "<p class='work-links'>" +
-      item.links.map(function (link) {
+      links.map(function (link) {
         return "<a href='" + esc(link.url) + "'>" + esc(link.label) + "</a>";
       }).join("") +
       "</p>"
@@ -383,7 +384,8 @@
         "<figure class='lightbox-slide'><img alt='' /></figure>" +
         "<button class='lb-nav' type='button' data-dir='1' aria-label='Next slide'>›</button>" +
       "</div>" +
-      "<p class='lightbox-help'>Arrow keys move between slides. Escape closes.</p>";
+      "<p class='lightbox-help'><span>Arrow keys move between slides. Escape closes.</span>" +
+        "<a class='lb-source' target='_blank' rel='noopener' hidden></a></p>";
     document.body.appendChild(root);
 
     const titleEl = root.querySelector("#lb-title");
@@ -391,6 +393,7 @@
     const prev = root.querySelector("[data-dir='-1']");
     const next = root.querySelector("[data-dir='1']");
     const fullscreen = root.querySelector(".lb-fullscreen");
+    const source = root.querySelector(".lb-source");
     fullscreen.hidden = !document.fullscreenEnabled || typeof root.requestFullscreen !== "function";
     let current = null;
     let index = 0;
@@ -412,6 +415,11 @@
       current = item;
       index = start || 0;
       lastFocus = document.activeElement;
+      source.hidden = !item.slideSource;
+      if (item.slideSource) {
+        source.href = item.slideSource.url;
+        source.textContent = item.slideSource.label;
+      }
       show();
       root.classList.add("is-open");
       root.setAttribute("aria-hidden", "false");

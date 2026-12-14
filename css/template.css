@@ -862,11 +862,23 @@ main {
 }
 
 .lightbox-help {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem 1rem;
   margin: 0;
   padding: 0 1rem 0.85rem;
   color: #bdbdbd;
   font-size: 0.8rem;
   text-align: center;
+}
+
+.lb-source {
+  color: #fff;
+}
+
+.lb-source[hidden] {
+  display: none;
 }
 
 body.lightbox-open {
