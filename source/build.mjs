@@ -202,7 +202,7 @@ ${lesson ? `<details class="demo teaching-video"><summary>${escape(lesson.title)
 <section class="resource-strip"><div><h2>Teach Galápagos</h2><p>Curriculum design and professional development for English teachers, with lesson observation and feedback.</p>
 ${itemLinks([['Content and Language Integrated Learning workshop (PowerPoint)', 'assets/clil-teacher-training.pptx'],['Project-based learning workshop (PowerPoint)', 'assets/project-based-teaching.pptx']])}</div>
 <a class="btn" href="${google}/project-page">View teaching project</a></section>
-<section class="prose lower"><h2>Leadership and service</h2><p>Department representative for Graduate Student Government, program manager for the Michigan Tech NSBE chapter, and summer youth counselor. Participated in ${link(linkedin, 'AIESEC’s Global Talent Exchange in Colombia')}.</p></section>`));
+<section class="prose lower"><h2>Leadership and service</h2><p>Department representative for Graduate Student Government, program manager for the Michigan Tech NSBE chapter, and summer youth counselor. Participated in ${link('https://gis-production-eu.s3.eu-west-1.amazonaws.com/attachments/opportunityapplication/1500657793_original.pdf', 'AIESEC’s Global Talent Exchange in Colombia (certificate PDF)')}.</p></section>`));
 
 await page('presentations.html', 'Presentations and Achievements', 'Conference presentations, course decks, and professional recognition.', 'presentations.html', wrap(`
 ${intro('Presentations and achievements', 'Selected talks, conference contributions, and recognition.')}
