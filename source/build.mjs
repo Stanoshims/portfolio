@@ -11,6 +11,9 @@ const viewerVersion = createHash('sha256')
   .update(await readFile(new URL('../js/viewer.js', import.meta.url)))
   .update(await readFile(new URL('../css/template.css', import.meta.url)))
   .digest('hex').slice(0, 12);
+const professionalStyleVersion = createHash('sha256')
+  .update(await readFile(new URL('../css/professional.css', import.meta.url)))
+  .digest('hex').slice(0, 12);
 const cv = 'assets/stanislaus-oshimeje-cv.pdf';
 const linkedin = 'https://www.linkedin.com/in/stanislaus-oshimeje';
 const github = 'https://github.com/Stanoshims';
@@ -49,7 +52,7 @@ function layout(title, description, active, content, script = false) {
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escape(title)} | Stanislaus Oshimeje</title><meta name="description" content="${escape(description)}">
-<link rel="stylesheet" href="css/template.css${script ? `?v=${viewerVersion}` : ''}"><link rel="stylesheet" href="css/professional.css">
+<link rel="stylesheet" href="css/template.css${script ? `?v=${viewerVersion}` : ''}"><link rel="stylesheet" href="css/professional.css${active === 'index.html' ? `?v=${professionalStyleVersion}` : ''}">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -119,6 +122,16 @@ await page('index.html', 'Human Factors & UX Research', 'A portfolio of human fa
   <div class="actions"><a class="btn btn-primary" href="projects.html">Explore selected work</a></div>
   ${profiles()}
 </div><figure class="hero-photo"><img src="assets/stanislaus.jpg" alt="Stanislaus Oshimeje speaking with event attendees"></figure></div></section>
+<section class="wrap page-wrap accomplishments" aria-labelledby="accomplishments-heading">
+  <h2 id="accomplishments-heading">Research and professional accomplishments</h2>
+  <dl class="accomplishment-grid">
+    <div><dt>Research participant sessions</dt><dd class="accomplishment-value">520+</dd><dd>Online and laboratory studies</dd></div>
+    <div><dt>Customer discovery interviews</dt><dd class="accomplishment-value">100+</dd><dd>Technology commercialization research</dd></div>
+    <div><dt>${link('#ux-impact', 'Websites improved')}</dt><dd class="accomplishment-value">3</dd><dd>Research-informed usability improvements</dd></div>
+    <div><dt>${link('research.html', 'First-author publications')}</dt><dd class="accomplishment-value">2</dd><dd>Published academic research</dd></div>
+    <div><dt>Research assistants supervised</dt><dd class="accomplishment-value">5</dd><dd>Research leadership and coordination</dd></div>
+  </dl>
+</section>
 <section class="wrap page-wrap impact-feature" id="ux-impact" aria-labelledby="ux-impact-heading">
   <h2 id="ux-impact-heading">UX Research with Real-World Impact</h2>
   <p class="lede">I study how people interact with digital interfaces, including websites, video games, research simulators, and AI tools. I turn behavioral evidence into design recommendations that have informed improvements to web platforms.</p>
@@ -132,9 +145,10 @@ await page('index.html', 'Human Factors & UX Research', 'A portfolio of human fa
 <a class="btn" href="experience.html">View experience</a></div></section>`);
 
 await page('about.html', 'About Me', 'Education, research interests, and background.', 'about.html', wrap(`
-${intro('About me', 'I’m a PhD researcher in Applied Cognitive Science and Human Factors at Michigan Technological University.')}
+${intro('About me', 'I am a Ph.D. researcher in Applied Cognitive Science and Human Factors at Michigan Technological University, passionate about understanding human behavior and designing technologies that enhance human performance and user experience.')}
 <div class="about-grid"><div class="prose">
-<p>My research examines how goals, uncertainty, and individual differences shape decisions in complex systems. I design behavioral studies, analyze data in R and Python, and use the results to inform technology design and evaluation.</p>
+<p>My research spans human–AI interaction, human–robot interaction, usability evaluation, and judgment and decision-making. I have conducted and contributed to mixed-methods research involving over 520 participant sessions, applying qualitative interviews, controlled experiments, surveys, eye tracking, and statistical analysis using R and Python.</p>
+<p>I translate research findings into practical solutions, including usability recommendations that have informed improvements to operational websites. Through interdisciplinary research, entrepreneurship, and collaborative projects, I aim to bridge the gap between academic research and real-world technological innovation.</p>
 <p>Before graduate research, I worked internationally in education, curriculum development, and workplace training. That work taught me to observe what people need to learn, design for their context, and evaluate whether an intervention helps.</p>
 <h2>Education</h2>
 <ul class="degree-list"><li><strong>PhD, Applied Cognitive Science and Human Factors</strong><span>Michigan Technological University · in progress</span></li>
